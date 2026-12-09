@@ -203,8 +203,9 @@ Outreach → Follow-ups → Reply analysis → Meeting booking → Pipeline mana
    company by changing only the two names, it is not outreach, it is a mailshot. The
    draft prompt enforces this: at most three pieces of proposed work, each traceable to
    the verified evidence, never a recital of Grandeur's service range.
-11. **Send window: 15:00–02:00 IST, Monday to Friday.** No outbound email leaves outside
-   that window. Owner rule, set 2026-08-26. The window spans midnight deliberately — it
+11. **No send window (owner rule, 2026-12-09).** An approved email may go out at any
+   time, any day; spacing of one email per 10 minutes and the public-holiday block stay.
+   *Superseded:* 15:00–02:00 IST, Monday to Friday, owner rule set 2026-08-26. The window spans midnight deliberately — it
    tracks the US working day, which is where the target markets are. Enforced twice: the
    sender's schedule only polls inside it, and `Build Send Queue` re-checks the clock and
    queues nothing outside it, so a manual run cannot bypass the rule.

@@ -203,7 +203,7 @@ address.
 | Hunter API credential | ✅ done (`RVNuMRGVdJhoNhT2`) |
 | A target-market prospect to test with | ✅ done — Aescape scored 82, draft is in Outreach |
 | Sender timezone | ✅ pinned to `Asia/Kolkata` on the workflow itself |
-| Send window 15:00–02:00 IST, Mon–Fri | ✅ enforced in the cron **and** in `Build Send Queue` |
+| Send window | ✅ removed 2026-12-09 — send any time (live n8n change pending, see BUILD_LOG) |
 | Approve the Aescape draft | ✅ approved and **sent** to Nick Nelson 2026-08-26 |
 | Remote-only rule | ✅ research reports work arrangement, eligibility gate blocks non-remote |
 | One email per 10 minutes | ✅ poll every 10 min, one send per run |
@@ -268,7 +268,7 @@ Excel cannot push changes to n8n, so a watcher has to sit in Microsoft's side. S
 6. Save.
 
 Approving a row then fires the send within seconds instead of waiting for the next poll.
-The 10-minute spacing rule and the 15:00–02:00 IST window still apply — approval releases
+The 10-minute spacing rule still applies (the send window was removed 2026-12-09) — approval releases
 the email into the queue, it does not bypass the guards.
 
 ### (e) Apollo.io API key (contact enrichment)
