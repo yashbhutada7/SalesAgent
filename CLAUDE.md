@@ -30,8 +30,9 @@ Firm name in outreach: **Grandeur Advisors LLP** (Advisors, never Advisory).
 3. Only roles that are explicitly **on-site** are blocked. Remote and hybrid roles are ready
    to send (owner rule, 2026-11-24). The email for them is written the same as any other
    proposal: no mention of remote working, location or India.
-4. Send window 15:00–02:00 IST, Mon–Fri, at most one email per 10 minutes. No email or
-   follow-up goes out on a public holiday in the prospect's country (owner rule,
+4. **No send window** (owner rule, 2026-12-09): once a draft is Approved in the Outreach
+   tab it may go out at any time of day, any day. The only spacing kept is at most one
+   email per 10 minutes. No email or follow-up goes out on a public holiday in the prospect's country (owner rule,
    2026-11-24). For the USA that means federal holidays plus the Friday after
    Thanksgiving, and for the UK it means England & Wales bank holidays. The Sender and
    the Follow-Up Sequencer compute these by rule. A later **Follow-Up Date** typed on a

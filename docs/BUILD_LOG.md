@@ -2988,3 +2988,27 @@ Step 1. Confirmed authoritatively in the mailbox: "RE: P2P, O2C and close suppor
 conversationId as the original 2026-09-03 "P2P, O2C and close support" - i.e. the follow-up lands
 in the original thread, sent to the prospect, no 404, no error branch. Published 26c2863a.
 Throwaway "Threading Probe" workflow archived.
+
+## 2026-12-09 - Owner rule: no send window
+
+Owner (to Arya): "You can send emails at any time there is no time frame to send an email.
+Once it is coming to your outreach tab, you can send it."
+
+Replaces the 15:00-02:00 IST, Mon-Fri window (set 2026-08-26). Kept unchanged:
+owner approval in the Outreach tab, one email per 10 minutes (domain reputation), and the
+public-holiday block in the prospect's country (a separate owner rule, 2026-11-24).
+
+Rule docs updated: CLAUDE.md, PROJECT_BRIEF.md, EMAIL_APPROVAL_DESIGN.md, OWNER_SETUP.md.
+
+### Live n8n change - PENDING (no n8n access in this session)
+
+1. **Outreach Sender** - schedule trigger: replace the two legs
+   (`*/10 15-23 * * 1-5` and `*/10 0-1 * * 2-6`) with one: `*/10 * * * *`.
+2. **Outreach Sender** - `Build Send Queue`: delete the window gate
+   (`eveningLeg` / `afterMidnightLeg` / `return []`). Keep `SEND_BATCH_SIZE = 1` and the
+   holiday check.
+3. **Follow-Up Sequencer** - drop the fixed 17:00 IST send time / weekday-hours limits so a
+   due follow-up goes on the next tick. Cadence (2 clear working days, max 3, same thread)
+   and the holiday check stay.
+4. Publish both, keep both switched on, and confirm on the next tick outside the old window
+   that an approved row sends.

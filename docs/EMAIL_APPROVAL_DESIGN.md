@@ -12,7 +12,7 @@ Agreed with owner 2026-08-24.
 | Email drafting | **Draft before approval, into Excel** (owner approves the real message) |
 | Recipient email source | **Hunter** — `domainSearch` then `emailFinder`, confidence recorded |
 | Approval detection | **Poll** — Excel cannot push change events to n8n |
-| Send window | **15:00–02:00 IST, Mon–Fri** — enforced in the cron *and* in `Build Send Queue` |
+| Send window | **None** (owner, 2026-12-09) — approved drafts send at any time; was 15:00–02:00 IST Mon–Fri |
 | Send rate | **1 email per 10 minutes** — poll every 10 min, `SEND_BATCH_SIZE = 1` |
 | Eligible roles | **Not hybrid, not on-site** — only an explicit office requirement blocks; unstated qualifies |
 | Draft content | Greeting → warm line → **the question** → who Grandeur is → how we solve it → link + ask |
